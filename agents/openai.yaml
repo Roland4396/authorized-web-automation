@@ -1,0 +1,4 @@
+interface:
+  display_name: "Authorized Web Automation"
+  short_description: "Build authorized browser automation reliably"
+  default_prompt: "Use $authorized-web-automation to analyze an owned web workflow and build a robust automation scaffold."
